@@ -86,4 +86,4 @@ pnpm typecheck   # tsc
 pnpm build       # esbuild → dist/
 ```
 
-当前为 **v0.0.3**。问题与建议请到 [Issues](https://github.com/dalaoliu777/siyuan-encrypted-record/issues) 反馈。
+当前为 **v1.31.0**。问题与建议请到 [Issues](https://github.com/dalaoliu777/siyuan-encrypted-record/issues) 反馈。
