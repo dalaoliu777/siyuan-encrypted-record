@@ -4,9 +4,9 @@
 
 **只加密你选中的那几句话。** 同一段里其它文字保持明文；需要时也能加密整个块。
 
-![记录加密预览](preview.png)
+![记录加密预览](https://gitee.com/liliesp/siyuan-encrypted-record/raw/main/preview.png)
 
-![记录加密功能演示](demo.gif)
+![记录加密功能演示](https://gitee.com/liliesp/siyuan-encrypted-record/raw/main/demo.webp)
 
 AES-256-GCM · PBKDF2-SHA256 · 主密码只驻留内存 · [MIT 开源](LICENSE)
 
@@ -86,4 +86,4 @@ pnpm typecheck   # tsc
 pnpm build       # esbuild → dist/
 ```
 
-当前为 **v0.0.2**。问题与建议请到 [Issues](https://github.com/dalaoliu777/siyuan-encrypted-record/issues) 反馈。
+当前为 **v0.0.3**。问题与建议请到 [Issues](https://github.com/dalaoliu777/siyuan-encrypted-record/issues) 反馈。

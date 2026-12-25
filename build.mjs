@@ -1,6 +1,7 @@
 import {build} from "esbuild";
-import {copyFile, mkdir} from "node:fs/promises";
+import {copyFile, mkdir, rm} from "node:fs/promises";
 
+await rm("dist", {recursive: true, force: true});
 await mkdir("dist", {recursive: true});
 await mkdir("dist/i18n", {recursive: true});
 
@@ -22,5 +23,5 @@ await copyFile("README.md", "dist/README.md");
 await copyFile("LICENSE", "dist/LICENSE");
 await copyFile("icon.png", "dist/icon.png");
 await copyFile("preview.png", "dist/preview.png");
-await copyFile("demo.gif", "dist/demo.gif");
+await copyFile("demo.webp", "dist/demo.webp");
 console.log("built dist/");

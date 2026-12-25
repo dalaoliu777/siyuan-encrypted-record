@@ -2,7 +2,7 @@
   "name": "siyuan-encrypted-record",
   "author": "Liudaguo",
   "url": "https://github.com/dalaoliu777/siyuan-encrypted-record",
-  "version": "0.0.2",
+  "version": "0.0.3",
   "minAppVersion": "3.8.4",
   "backends": ["all"],
   "frontends": ["all"],
