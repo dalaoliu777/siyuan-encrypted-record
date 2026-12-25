@@ -19,6 +19,7 @@
   "setupDone": "Master password set",
   "encryptUnlockHint": "Enter the master password to unlock the vault and encrypt the selected text. The master password is never stored.",
   "unlockHint": "Enter the master password to decrypt records",
+  "author": "Author",
   "changePassword": "Change master password",
   "changePasswordHint": "Re-wraps the key; existing encrypted records stay readable",
   "currentPassword": "Current password",

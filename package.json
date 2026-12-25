@@ -1,8 +1,9 @@
 {
   "name": "siyuan-encrypted-record",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "private": true,
   "license": "MIT",
+  "author": "Liudaguo",
   "repository": {
     "type": "git",
     "url": "https://github.com/dalaoliu777/siyuan-encrypted-record.git"

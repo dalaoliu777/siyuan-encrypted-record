@@ -554,6 +554,10 @@ export default class EncryptedRecordPlugin extends Plugin {
             },
         });
         setting.addItem({
+            title: this.i18n.author,
+            description: "Liudaguo",
+        });
+        setting.addItem({
             title: this.i18n.changePassword,
             description: this.i18n.changePasswordHint,
             createActionElement: () => {

@@ -1,8 +1,8 @@
 {
   "name": "siyuan-encrypted-record",
-  "author": "dalaoliu777",
+  "author": "Liudaguo",
   "url": "https://github.com/dalaoliu777/siyuan-encrypted-record",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "minAppVersion": "3.8.4",
   "backends": ["all"],
   "frontends": ["all"],
@@ -11,11 +11,13 @@
     "zh-CN": "记录加密"
   },
   "description": {
-    "default": "Encrypt individual blocks with a master password",
-    "zh-CN": "用主密码加密单条记录"
+    "default": "Encrypt selected text inline or entire blocks with a master password. AES-256-GCM, local-first.",
+    "zh-CN": "用主密码加密选中的文字（行内）或整个块；AES-256-GCM、本地优先，每次解密都需输入密码。"
   },
   "readme": {
     "default": "README.md"
   },
-  "keywords": ["加密", "encrypt", "privacy", "隐私"]
+  "icon": "icon.png",
+  "preview": "preview.png",
+  "keywords": ["加密", "笔记加密", "本地加密", "隐私", "安全", "encrypt", "privacy", "secret"]
 }

@@ -20,4 +20,7 @@ await copyFile("i18n/zh_CN.json", "dist/i18n/zh_CN.json");
 await copyFile("plugin.json", "dist/plugin.json");
 await copyFile("README.md", "dist/README.md");
 await copyFile("LICENSE", "dist/LICENSE");
+await copyFile("icon.png", "dist/icon.png");
+await copyFile("preview.png", "dist/preview.png");
+await copyFile("demo.gif", "dist/demo.gif");
 console.log("built dist/");

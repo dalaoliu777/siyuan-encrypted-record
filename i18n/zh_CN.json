@@ -19,6 +19,7 @@
   "setupDone": "主密码已设置",
   "encryptUnlockHint": "输入主密码，解锁保险库",
   "unlockHint": "输入主密码以解密记录",
+  "author": "作者",
   "changePassword": "修改主密码",
   "changePasswordHint": "只重新包裹密钥，已加密的记录仍然可以解密",
   "currentPassword": "当前密码",
