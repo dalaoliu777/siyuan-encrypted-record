@@ -1,0 +1,21 @@
+{
+  "name": "siyuan-encrypted-record",
+  "author": "dalaoliu777",
+  "url": "https://github.com/dalaoliu777/siyuan-encrypted-record",
+  "version": "0.0.1",
+  "minAppVersion": "3.8.4",
+  "backends": ["all"],
+  "frontends": ["all"],
+  "displayName": {
+    "default": "Encrypted Record",
+    "zh-CN": "记录加密"
+  },
+  "description": {
+    "default": "Encrypt individual blocks with a master password",
+    "zh-CN": "用主密码加密单条记录"
+  },
+  "readme": {
+    "default": "README.md"
+  },
+  "keywords": ["加密", "encrypt", "privacy", "隐私"]
+}

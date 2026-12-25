@@ -1,0 +1,100 @@
+/* 记录加密 - 样式 */
+
+.ser-lockcard {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 10px;
+    margin: 4px 0;
+    border: 1px solid var(--b3-border-color);
+    border-radius: var(--b3-border-radius);
+    background: var(--b3-theme-surface);
+    color: var(--b3-theme-on-surface);
+}
+
+.ser-lockcard__icon {
+    width: 16px;
+    height: 16px;
+    flex: none;
+    fill: currentColor;
+    opacity: 0.7;
+}
+
+.ser-lockcard__text {
+    flex: 1;
+    font-size: 13px;
+    opacity: 0.8;
+}
+
+.ser-lockcard__btn {
+    flex: none;
+    padding: 2px 8px;
+}
+
+.ser-lockcard--corrupted {
+    border-color: var(--b3-card-error-color);
+}
+
+.ser-lockcard--corrupted .ser-lockcard__icon {
+    fill: var(--b3-card-error-color);
+    opacity: 1;
+}
+
+/* 顶栏图标：锁定时半透明 */
+.ser-locked svg {
+    opacity: 0.45;
+}
+
+.ser-plaintext {
+    white-space: pre-wrap;
+    word-break: break-word;
+    font-family: var(--b3-font-family-code);
+    font-size: 14px;
+    line-height: 1.6;
+    margin: 0;
+    user-select: text;
+}
+
+/* 对话框按钮之间留出间距，避免「取消」「确定」贴在一起 */
+.serif-dialog .b3-dialog__action {
+    display: flex;
+    justify-content: flex-end;
+    gap: 8px;
+}
+
+/* 行内密文：不显示 base64，显示成一个小徽标；文本节点仍是密文。
+   注意：原文本靠 font-size:0 隐藏，但 inline 元素的边框盒高度取自自身的
+   font-size（会塌成一条线，只剩“橙色下划线”）；必须用 inline-flex 让
+   ::before 的徽标文字撑起边框盒，才能画出完整的圆角描边框。 */
+.protyle-wysiwyg span[data-type~="code"].ser-inline-token {
+    display: inline-flex !important;
+    align-items: center;
+    vertical-align: baseline;
+    font-size: 0 !important;
+    font-family: var(--b3-font-family) !important;
+    line-height: 1.6 !important;
+    white-space: nowrap !important;
+    word-break: keep-all !important;
+    padding: 1px 8px !important;
+    margin: 0 2px !important;
+    border: 1px solid #ec5b2b !important;
+    border-radius: 8px !important;
+    background: transparent !important;
+    background-color: transparent !important;
+    background-image: none !important;
+    box-shadow: none !important;
+    text-decoration: none !important;
+    color: #6ba1e6 !important;
+    cursor: pointer;
+}
+
+.protyle-wysiwyg span[data-type~="code"].ser-inline-token::before {
+    content: attr(data-ser-label);
+    display: inline-block;
+    font-size: 13px;
+    line-height: 1.5;
+    font-family: var(--b3-font-family);
+    color: #6ba1e6 !important;
+    text-decoration: none !important;
+    white-space: nowrap;
+}
