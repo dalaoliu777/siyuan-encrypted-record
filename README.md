@@ -10,7 +10,7 @@
 
 AES-256-GCM · PBKDF2-SHA256 · 主密码只驻留内存 · [MIT 开源](LICENSE)
 
-[GitHub](https://github.com/dalaoliu777/siyuan-encrypted-record) · [Gitee 镜像](https://gitee.com/liliesp/siyuan-encrypted-record) · [报告问题](https://github.com/dalaoliu777/siyuan-encrypted-record/issues)
+[GitHub](https://github.com/dalaoliu777/siyuan-encrypted-record) · [Gitee 镜像](https://gitee.com/liliesp/siyuan-encrypted-record) · [链滴教程帖](https://ld246.com/article/1798198547663) · [报告问题](https://github.com/dalaoliu777/siyuan-encrypted-record/issues)
 
 > 上方图片为原创界面示意，示例文字为虚构，不包含任何真实笔记内容。
 
